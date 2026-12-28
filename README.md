@@ -55,6 +55,4 @@
 
 ---
 
-> *Disclouser: AI was not used in any step of the HTTP development nor research.*
->
 </details>
