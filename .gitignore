@@ -1,0 +1,5 @@
+*.vscode
+*.env
+*.nfs*
+*.DS_Store
+*node_modules/
